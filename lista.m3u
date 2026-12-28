@@ -1,0 +1,396 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2709
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww18020\viewh20560\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 #EXTM3U\
+\
+#EXTINF:-1 tvg-id="ORBITTV.do" tvg-name="ORBIT TV" tvg-logo="https://i.imgur.com/g81rbY9.png" group-title="Peliculas",ORBIT TV\
+https://edge.essastream.com/orbittv/index.m3u8\
+#EXTINF:-1 tvg-id="ImagenUniversalTV.do" tvg-name="ImagenUniversalTv" tvg-logo="https://i.imgur.com/SYtiP3s.png" group-title="Peliculas",ImagenUniversalTv\
+https://imagenuniversaltv.net:3771/hybrid/play.m3u8?DVR\
+#EXTINF:-1 tvg-id="ManaclarTelevision.do" tvg-name="Manclar television" tvg-logo="https://i.imgur.com/FxIkfi1.png" group-title="Peliculas",Manclar television\
+https://5790d294af2dc.streamlock.net/manaclar/manaclar/playlist.m3u8\
+#EXTINF:-1 tvg-id="Canal13LaRioja.ar" tvg-name="Canal 13 La Rioja" tvg-logo="https://i.imgur.com/DxPzRy8.png" group-title="Peliculas",Canal 13 La Rioja\
+https://stream.arcast.net:4443/mp/mp/playlist.m3u8\
+#EXTINF:-1 tvg-id="Canal13LaRioja.ar" tvg-name="Canal 13 La Rioja (480p)" group-title="Peliculas",Canal 13 La Rioja (480p)\
+http://arcast.net:1935/mp/mp/playlist.m3u8\
+#EXTINF:-1 tvg-id="MovieSphere" tvg-name="Movie Sphere" group-title="Peliculas",Movie Sphere\
+https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/1080p-en-cc/index.m3u8\
+#EXTINF:-1 tvg-id="PopcornCentral.mx@SD" tvg-name="Popcorn Central (1080p)" group-title="Peliculas",Popcorn Central (1080p)\
+https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8\
+#EXTINF:-1 tvg-id="Microvision10.do" tvg-name="Microvision" group-title="Peliculas",Microvision\
+https://streaming.telecablecentral.com.do/live/MicroHD/chunklist_w1829688679.m3u8\
+#EXTINF:-1 tvg-id="Canal8CCProducciones.py" tvg-name="Canal 8 C&C Producciones" group-title="Peliculas",Canal 8 C&C Producciones\
+https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8\
+#EXTINF:-1 tvg-id="CanalDTV.do" tvg-name="CANALDTVLATINO" group-title="Peliculas",CANALDTVLATINO\
+https://s.emisoras.tv:8081/dtv/tracks-v1a1/mono.ts.m3u8\
+#EXTINF:-1 tvg-id="CineSony.us" tvg-name="Cine Sony" tvg-logo="https://i.imgur.com/sra8bmy.png" group-title="Peliculas",Cine Sony\
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8\
+#EXTINF:-1 tvg-id="RETV.do" tvg-name="R&ETV" group-title="Peliculas",R&ETV\
+https://cloud2.streaminglivehd.com/8072/8072/chunklist_w529786315.m3u8\
+#EXTINF:-1 tvg-id="entchannel" tvg-name=\'93ent channel" group-title="Peliculas\'94,ent channel\
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8\
+#EXTINF:-1 tvg-id="entfamily" tvg-name=\'93ent family" group-title="Peliculas",ent family\
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8\
+#EXTINF:-1 tvg-id="NextHD" tvg-name="Next HD" group-title="Peliculas",Next HD\
+https://live.enhdtv.com:19360/nexthd/nexthd.m3u8\
+#EXTINF:-1 tvg-id="MegaCineTV.do" tvg-name="Mega Cine TV (720p)" group-title="Peliculas",Mega Cine TV (720p)\
+https://edge.essastream.com/megacinetv/tracks-v1a1/mono.m3u8\
+#EXTINF:-1 tvg-id="ImagenUniversalTV.do" tvg-name="Imagen Universal" group-title="Peliculas",Imagen Universal\
+https://imagenuniversaltv.net:3771/hybrid/play.m3u8\
+#EXTINF:-1 tvg-id="ORBITTV.do" tvg-name="ORBIT TV (1080p)" group-title="Peliculas",ORBIT TV (1080p)\
+https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8\
+#EXTINF:-1 tvg-id="MyTimeMovieNetwork.mx" tvg-name="MyTime Movie Network Mexico (720p)" group-title="Peliculas",MyTime Movie Network Mexico (720p)\
+https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8\
+#EXTINF:-1 tvg-id="MyTimeMovieNetwork.es\'94 tvg-name="MyTime movie network Spain (1080p)" group-title="Peliculas",MyTime movie network Spain (1080p)\
+https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8\
+#EXTINF:-1 tvg-id="CascaraTV.do" tvg-name="Cascara TV (720p)" group-title="Peliculas",Cascara TV (720p)\
+https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8\
+\
+\
+\
+\
+\
+\
+EXTINF:-1 tvg-id="CineAdrenalina.us" tvg-name="Cine adrenalina" group-title="Pluto TV",Cine adrenalina\
+https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8\
+#EXTINF:-1 tvg-id="Cineaventura.us" tvg-name="Cine aventura" group-title="Pluto TV",Cine aventura\
+https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVCineComedia.us" tvg-name="Cine comedia" group-title="Pluto TV",Cine comedia\
+https://jmp2.uk/plu-5f513564e4622a0007c578c0.m3u8\
+#EXTINF:-1 tvg-id="CineAmor.us" tvg-name="Cine Amor" group-title="Pluto TV",Cine Amor\
+https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8\
+#EXTINF:-1 tvg-id="Cineenespanol.us" tvg-name="Cine en espa\'f1ol" group-title="Pluto TV",Cine en espa\'f1ol\
+https://jmp2.uk/plu-5cf96b1c4f1ca3f0629f4bf0.m3u8\
+#EXTINF:-1 tvg-id="CinePremiere.us" tvg-name="Cine Premiere" group-title="Pluto TV",Cine Premiere\
+https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8\
+#EXTINF:-1 tvg-id="CineTerror.us" tvg-name="Cine terror" group-title="Pluto TV",Cine terror\
+https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8\
+#EXTINF:-1 tvg-id="CSIenespanol.us" tvg-name="CSI en Espa\'f1ol" group-title="Pluto TV",CSI en Espa\'f1ol\
+https://jmp2.uk/plu-604928d54a4f730007ff76bc.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVMisterios.us" tvg-name="Misterios sin resolver" group-title="Pluto TV",Misterios sin resolver\
+https://jmp2.uk/plu-5f4d882d5233170007ee880e.m3u8\
+#EXTINF:-1 tvg-id="AcapulcoShore.us" tvg-name="Acapulco Shore" group-title="Pluto TV",Acapulco Shore\
+https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8\
+\
+#EXTINF:-1 tvg-id=\'93DragRace.us\'94 tvg-name="Drag Race Pluto TV" group-title="Pluto TV",Drag Race Pluto TV\
+https://jmp2.uk/plu-5ce5a8954311f992edbe1da2.m3u8\
+#EXTINF:-1 tvg-id="5f1aadf373bed3000794d1d7" tvg-name="Shore" group-title="Pluto TV",Shore\
+https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8\
+#EXTINF:-1 tvg-id="MTVJerseyShore.us" tvg-name="MTV Jerseys" group-title="Pluto TV",MTV Jerseys\
+https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8\
+#EXTINF:-1 tvg-id="MTVReality.us" tvg-name="MTV Reality (720p)" group-title="Pluto TV",MTV Reality (720p)\
+https://jmp2.uk/plu-6130d8dc943001000708548d.m3u8\
+#EXTINF:-1 tvg-id="MTVReality.us" tvg-name="MTV Reality (720p)" group-title="Pluto TV",MTV Reality (720p)\
+https://jmp2.uk/plu-5de91b7ea86ee60009d89e75.m3u8\
+#EXTINF:-1 tvg-id="MTVRocks.us" tvg-name="MTV Rocks" group-title="Pluto TV",MTV Rocks\
+https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8\
+#EXTINF:-1 tvg-id="LosarchivosdelFBI.us" tvg-name="Los archivos del FBI" group-title="Pluto TV",Los archivos del FBI\
+https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8\
+#EXTINF:-1 tvg-id="LosAsesinatosdeMidsomer.us" tvg-name="Los Asesinatos de Midsomer" group-title="Pluto TV",Los Asesinatos de Midsomer\
+https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVLosnuevosdetectives.us" tvg-name="Los nuevos detectives" group-title="Pluto TV",Los nuevos detectives\
+https://jmp2.uk/plu-5f1acba0d1f6340007db8843.m3u8\
+#EXTINF:-1 tvg-id="MTVRidiculousness.us" tvg-name="MTV Ridiculousness (720p)" group-title="Pluto TV",MTV Ridiculousness (720p)\
+https://jmp2.uk/plu-5e98a911c881310007d7aae2.m3u8\
+#EXTINF:-1 tvg-id="ParamountNetworkdePluto.us" tvg-name="Paramount Network de Pluto TV" group-title="Pluto TV",Paramount Network de Pluto TV\
+https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVALaMexicana.us" tvg-name="Pluto TV A La Mexicana" group-title="Pluto TV",Pluto TV A La Mexicana\
+https://jmp2.uk/plu-5dfcde52d28b09000a42d7a2.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVAmoryMentiras.us" tvg-name="Pluto TV Amor y Mentiras" group-title="Pluto TV",Pluto TV Amor y Mentiras\
+https://jmp2.uk/plu-698a45156dc3c71eb1ba6599.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVDocumentales.us" tvg-name="Pluto Documentales" group-title="Pluto TV",Pluto Documentales\
+https://jmp2.uk/plu-600ae6a78d801e0007117d21.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVAventura.us" tvg-name="Pluto TV Aventura" group-title="Pluto TV",Pluto TV Aventura\
+https://jmp2.uk/plu-5ddc266f80e3550009136843.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVCatastrofes.us" tvg-name="Pluto TV Cat\'e1strofes" group-title="Pluto TV",Pluto TV Cat\'e1strofes\
+https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVCineAccion.us" tvg-name="Pluto TV Cine Acci\'f3n" group-title="Pluto TV",Pluto TV Cine Acci\'f3n\
+https://jmp2.uk/plu-5f1ac2591dd8880007bb7d6d.m3u8\
+#EXTINF:-1 tvg-id=\'93PlutoTVCineClasico.us\'94 tvg-name="Pluto TV Cine Cl\'e1sico" group-title="Pluto TV",Pluto TV Cine Cl\'e1sico\
+https://jmp2.uk/plu-61373bb45168fe000773eecd.m3u8\
+#EXTINF:-1 tvg-id=\'93PlutoTVCineAccion.us\'94 tvg-name="Pluto TV Cine Acci\'f3n" group-title="Pluto TV",Pluto TV Cine Acci\'f3n\
+https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8\
+#EXTINF:-1 tvg-id=\'93PlutoTVCineClassicos.us\'94 tvg-name="Pluto TV Cine Cl\'e1sico" group-title="Pluto TV",Pluto TV Cine Cl\'e1sico\
+https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8\
+#EXTINF:-1 tvg-id=\'93PlutoTVCineComedia.us\'94 tvg-name="Pluto TV Cine Comedia" group-title="Pluto TV",Pluto TV Cine Comedia\
+https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8\
+#EXTINF:-1 tvg-id=\'93PlutoTVCineCrimen.us\'94 tvg-name="Pluto TV Cine Crimen" group-title="Pluto TV",Pluto TV Cine Crimen\
+https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8\
+#EXTINF:-1 tvg-id=\'93PlutoTVCineComedia.us\'94 tvg-name="Pluto TV Cine Comedia" group-title="Pluto TV",Pluto TV Cine Comedia\
+https://jmp2.uk/plu-5dcdde78f080d900098550e4.m3u8\
+#EXTINF:-1 tvg-id=\'93PlutoTVCineDeAutor.us\'94 tvg-name="Pluto TV Cine de autor" group-title="Pluto TV",Pluto TV Cine de autor\
+https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8\
+#EXTINF:-1 tvg-id=\'93PlutoTVCineDrama.us\'94 tvg-name="Pluto TV Cine Drama" group-title="Pluto TV",Pluto TV Cine Drama\
+https://jmp2.uk/plu-5f1ac947dcd00d0007937c08.m3u8\
+#EXTINF:-1 tvg-id=\'93PlutoTVCineDrama.us\'94 tvg-name="Pluto TV Cine Drama" group-title="Pluto TV",Pluto TV Cine Drama\
+https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVCineEstelar.us" tvg-name="Pluto TV Cine Estelar" group-title="Pluto TV",Pluto TV Cine Estelar\
+https://jmp2.uk/plu-5f1ac1f1b66c76000790ef27.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVCineEstelar.us" tvg-name="Pluto TV Cine Estelar" group-title="Pluto TV",Pluto TV Cine Estelar\
+https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVCineFamilia.us" tvg-name="Pluto TV Cine Familia" group-title="Pluto TV",Pluto TV Cine Familia\
+https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVCineInspirador.us" tvg-name="Pluto TV Cine Inspirador" group-title="Pluto TV",Pluto TV Cine Inspirador\
+https://jmp2.uk/plu-6806d519fea7414f33f57016.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVCineRomance.us" tvg-name="Pluto TV Cine Romance" group-title="Pluto TV",Pluto TV Cine Romance\
+https://jmp2.uk/plu-5dd7ea2aeab5230009986735.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVCineRomantico.us" tvg-name="Pluto TV Cine Rom\'e1ntico" group-title="Pluto TV",Pluto TV Cine Rom\'e1ntico\
+https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVCineSuspenso.us" tvg-name="Pluto TV Cine Suspenso" group-title="Pluto TV",Pluto TV Cine Suspenso\
+https://jmp2.uk/plu-5ddc4e8bcbb9010009b4e84f.m3u8\
+#EXTINF:-1 tvg-id=\'93CineTerror.us\'94 tvg-name="Pluto TV Cine Terror" group-title="Pluto TV",Pluto TV Cine Terror\
+https://jmp2.uk/plu-5dcddf1ed95e740009fef7ab.m3u8\
+#EXTINF:-1 tvg-id=\'93PlutoTVCocina.us\'94 tvg-name="Pluto TV Cocina" group-title="Pluto TV",Pluto TV Cocina\
+https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8\
+#EXTINF:-1 tvg-id="ComediaMadeinSpain.us" tvg-name="Pluto TV Comedia made in Spain" group-title="Pluto TV",Pluto TV Comedia made in Spain\
+https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8\
+\
+#EXTINF:-1 tvg-id="PlutoTVDocumentales.us" tvg-name="Pluto TV Documentales" group-title="Pluto TV",Pluto TV Documentales\
+https://jmp2.uk/plu-5ddc503ac7ef120009b101a2.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVEstilodeVida.us" tvg-name="Pluto TV Estilo de Vida" group-title="Pluto TV",Pluto TV Estilo de Vida\
+https://jmp2.uk/plu-5dcde0657444a40009cd2422.m3u8\
+#EXTINF:-1 tvg-id="66b0dfa1d512590008bfa7fd" tvg-name="Pluto TV Gore & Slasher" group-title="Pluto TV",Pluto TV Gore & Slasher\
+https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVHistoria.us" tvg-name="Pluto TV Historia (720p)" group-title="Pluto TV",Pluto TV Historia (720p)\
+https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVHistoria.us" tvg-name="Pluto TV Historia" group-title="Pluto TV",Pluto TV Historia\
+https://jmp2.uk/plu-5de5758e1a30dc00094fcd6c.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVHorror.us" tvg-name="Pluto TV Horror" group-title="Pluto TV",Pluto TV Horror\
+https://jmp2.uk/plu-6267d4d1fb694f0007a6af0e.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVHumor.us" tvg-name="Pluto TV Humor" group-title="Pluto TV",Pluto TV Humor\
+https://jmp2.uk/plu-5e8397936791b30007ebb5a7.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVImpacto.us\'94 tvg-name="Pluto TV Impacto" group-title="Pluto TV",Pluto TV Impacto\
+https://jmp2.uk/plu-68adc697116b783a33f99e6c.m3u8\
+#EXTINF:-1 tvg-id="6PlutoTVInvasionAlien.de" tvg-name="Pluto TV Invasi\'f3n Alien" group-title="Pluto TV",Pluto TV Invasi\'f3n Alien\
+https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8\
+#EXTINF:-1 tvg-id="Investiga.us" tvg-name="Pluto TV Investiga" group-title="Pluto TV",Pluto TV Investiga\
+https://jmp2.uk/plu-5dcde27ffae9520009c0c75a.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVNuestroCine.us" tvg-name="Pluto TV Nuestro Cine" group-title="Pluto TV",Pluto TV Nuestro Cine\
+https://jmp2.uk/plu-5defde6d6c07b50009cf0757.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVSeriesdeSciFi.us" tvg-name="Pluto TV Sci-Fi" group-title="Pluto TV",Pluto TV Sci-Fi\
+https://jmp2.uk/plu-5f6a38eaa5b68b0007a00e7a.m3u8\
+#EXTINF:-1 tvg-id="PlutoTVSeriesdeSciFi.us" tvg-name="Pluto TV Sci-Fi" group-title="Pluto TV",Pluto TV Sci-Fi\
+https://jmp2.uk/plu-5f2817d3d7573a00080f9175.m3u8\
+#EXTINF:-1 tvg-id="5b4fc274694c027be6ed3eea" tvg-name="Pluto TV Sci-Fi" group-title="Pluto TV",Pluto TV Sci-Fi\
+https://jmp2.uk/plu-5b4fc274694c027be6ed3eea.m3u8\
+#EXTINF:-1 tvg-id="5dcde1317578340009b751d0" tvg-name="Pluto TV Series" group-title="Pluto TV",Pluto TV Series\
+https://jmp2.uk/plu-5dcde1317578340009b751d0.m3u8\
+#EXTINF:-1 tvg-id="65cf6ab58145cb0008129ca8" tvg-name="Pluto TV Series criminales" group-title="Pluto TV",Pluto TV Series criminales\
+https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8\
+#EXTINF:-1 tvg-id="655f62ff954b020008c91ec6" tvg-name="Pluto TV Series de Crimen" group-title="Pluto TV",Pluto TV Series de Crimen\
+https://jmp2.uk/plu-655f62ff954b020008c91ec6.m3u8\
+#EXTINF:-1 tvg-id="6479ff1c17f5e10008ad2797" tvg-name="Pluto TV Series de Acci\'f3n" group-title="Pluto TV",Pluto TV Series de Acci\'f3n\
+https://jmp2.uk/plu-6479ff1c17f5e10008ad2797.m3u8\
+#EXTINF:-1 tvg-id="655f626d57fe4a00085c7c3e" tvg-name="Pluto TV Series de Comedia" group-title="Pluto TV",Pluto TV Series de Comedia\
+https://jmp2.uk/plu-655f626d57fe4a00085c7c3e.m3u8\
+#EXTINF:-1 tvg-id="655f636d954b020008c93299" tvg-name="Pluto TV Series de Drama" group-title="Pluto TV",Pluto TV Series de Drama\
+https://jmp2.uk/plu-655f636d954b020008c93299.m3u8\
+#EXTINF:-1 tvg-id="65662f8a2c46f300088a84cc" tvg-name="Pluto TV Series de Sci-Fi" group-title="Pluto TV",Pluto TV Series de Sci-Fi\
+https://jmp2.uk/plu-65662f8a2c46f300088a84cc.m3u8\
+#EXTINF:-1 tvg-id="5dd837642c6e9300098ad484" tvg-name="Pluto TV Series Latinas" group-title="Pluto TV",Pluto TV Series Latinas\
+https://jmp2.uk/plu-5dd837642c6e9300098ad484.m3u8\
+#EXTINF:-1 tvg-id="6806d570c178637410ae4962" tvg-name="Pluto TV Series de Otros Continentes" group-title="Pluto TV",Pluto TV Series de Otros Continentes\
+https://jmp2.uk/plu-6806d570c178637410ae4962.m3u8\
+#EXTINF:-1 tvg-id="5de802659167b10009e7deba" tvg-name="Pluto TV Series Retro" group-title="Pluto TV",Pluto TV Series Retro\
+https://jmp2.uk/plu-5de802659167b10009e7deba.m3u8\
+#EXTINF:-1 tvg-id="65ddec1ef7f0af0008be4b65" tvg-name="Pluto TV Series Sci-Fi" group-title="Pluto TV",Pluto TV Series Sci-Fi\
+https://jmp2.uk/plu-65ddec1ef7f0af0008be4b65.m3u8\
+#EXTINF:-1 tvg-id="5ec5761aabe4690007f6e047" tvg-name="Pluto TV Star Trek" group-title="Pluto TV",Pluto TV Star Trek\
+https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8\
+#EXTINF:-1 tvg-id="64a3f200f238ce0008d47247" tvg-name="Pluto TV True Crime" group-title="Pluto TV",Pluto TV True Crime\
+https://jmp2.uk/plu-64a3f200f238ce0008d47247.m3u8\
+#EXTINF:-1 tvg-id="5f1ac8a87cd38d000745d7cf" tvg-name="Pluto TV Thrillers" group-title="Pluto TV",Pluto TV Thrillers\
+https://jmp2.uk/plu-5f1ac8a87cd38d000745d7cf.m3u8\
+#EXTINF:-1 tvg-id="RetromusicaTelevision" tvg-name="Retromusica Television (720p)" group-title="General",Retromusica Television (720p)\
+https://vdochile.com:3864/stream/play.m3u8\
+\
+\
+\
+\
+\
+\
+\
+#EXTINF:-1 tvg-id="LasEstrellas.mx" tvg-name="Las Estrellas HD" group-title="Entretenimiento",Las Estrellas HD\
+http://181.224.200.5:2277/play/a00s/index.m3u8\
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America TV HD" group-title="Entretenimiento",America TV HD\
+http://181.224.200.5:2277/play/a0dc/index.m3u8\
+#EXTINF:-1 tvg-id="Telemundo.us" tvg-name="Telemundo" group-title="Entretenimiento",Telemundo\
+http://181.224.200.5:2277/play/a01q/index.m3u8\
+#EXTINF:-1 tvg-id="ElTreceSatelital.ar" tvg-name="El Trece Satelital" group-title="Entretenimiento",El Trece Satelital\
+https://live-01-02-eltrece.vodgc.net/eltrecetv_noti/tracks-v1/mono.m3u8\
+#EXTINF:-1 tvg-id="XEIPNTDT.mx" tvg-name="Canal 11 (1080p)" group-title="Entretenimiento",Canal 11 (1080p)\
+https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/\
+#EXTINF:-1 tvg-id="MVSTV.mx" tvg-name="MVS TV" group-title="Entretenimiento",MVS TV\
+https://dish.akamaized.net/Content/HLS_HLS_CLR/Live/channel(mvs)/variant.m3u8\
+#EXTINF:-1 tvg-id="DodoTV" tvg-name="Dodo TV" group-title="Entretenimiento",Dodo TV\
+https://cloud5.streaminglivehd.com:3651/hybrid/play.m3u8\
+#EXTINF:-1 tvg-id="ADN40.mx" tvg-name="ADN 40 (720p)" group-title="Entretenimiento",ADN 40 (720p)\
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8\
+#EXTINF:-1 tvg-id="EstrellaNews.us" tvg-name="Estrella News" group-title="Entretenimiento",Estrella News\
+https://estrellanews-samsung-us.amagi.tv/playlist1080p.m3u8\
+#EXTINF:-1 tvg-id="LasEstrellas.mx" tvg-name="Las Estrellas" group-title="Entretenimiento",Las Estrellas\
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_6.m3u8\
+#EXTINF:-1 tvg-id="TVPMazatlan.mx" tvg-name="TVP Mazatl\'e1n (720p)" group-title="Entretenimiento",TVP Mazatl\'e1n (720p)\
+https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8\
+#EXTINF:-1 tvg-id="TVPLosMochis.mx" tvg-name="TVP Los Mochis (720p)" group-title="Entretenimiento",TVP Los Mochis (720p)\
+https://5ca3e84a76d30.streamlock.net/gpacifico2/mochis.smil/playlist.m3u8\
+#EXTINF:-1 tvg-id="Telemax.mx" tvg-name="Telemax (XEWH-TDT) (1080p)" group-title="Entretenimiento",Telemax (XEWH-TDT) (1080p)\
+https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8\
+#EXTINF:-1 tvg-id="TVPObregon.mx" tvg-name="TVP Obreg\'f3n (720p)" group-title="Entretenimiento",TVP Obreg\'f3n (720p)\
+https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/playlist.m3u8\
+#EXTINF:-1 tvg-id="APlus.mx" tvg-name="A+" group-title="Entretenimiento",A+\
+https://mdstrm.com/live-stream-playlist/60b56be1000ea50835fa1e63.m3u8\
+#EXTINF:-1 tvg-id="TeleFormula.mx" tvg-name="TeleF\'f3rmula (720p)" group-title="Entretenimiento",TeleF\'f3rmula (720p)\
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8\
+#EXTINF:-1 tvg-id="AztecaInternacional.mx" tvg-name="Azteca Internacional (1080p)" group-title="Entretenimiento",Azteca Internacional (1080p)\
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8\
+#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-name="TVE Internacional America (1080p)" group-title="Entretenimiento",TVE Internacional America (1080p)\
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8\
+#EXTINF:-1 tvg-id="Latina.pe" tvg-name="Latina" group-title="Entretenimiento",Latina\
+https://jireh-9-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/latina/livestream0/chunks.m3u8?dpssid=b26855869e192dbb546d&sid=ba5t1l1xb2209352846369e1932eb5884&ndvc=0\
+#EXTINF:-1 tvg-id="MultimediosCDMX.mx" tvg-name="Multimedios CDMX (720p)" group-title="Entretenimiento",Multimedios CDMX (720p)\
+https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8\
+#EXTINF:-1 tvg-id="EstrellaGames.us" tvg-name="Estrella Games (1080p)" group-title="Entretenimiento",Estrella Games (1080p)\
+https://aegis-cloudfront-1.tubi.video/f28725de-4a81-4382-a86d-fac1d93b0d60/playlist.m3u8\
+#EXTINF:-1 tvg-id="WKAQTV22.pr" tvg-name="WKAQ-DT1 (Telemundo PR) (1080p)" group-title="Entretenimiento",WKAQ-DT1 (Telemundo PR) (1080p)\
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8\
+#EXTINF:-1 tvg-id="TeleOnce.pr" tvg-name="TeleOnce (1080p)" group-title="Entretenimiento",TeleOnce (1080p)\
+https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8\
+#EXTINF:-1 tvg-id="TVCuatro41.mx" tvg-name="TV Cuatro 4.1 (1080p)" group-title="Entretenimiento",TV Cuatro 4.1 (1080p)\
+https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8\
+\
+\
+\
+\
+\
+#EXTINF:-1 tvg-id="AMCLatinAmerica.us" tvg-name="AMC" tvg-logo="https://i.imgur.com/WznAFNv.png" group-title=\'93Premium\'94,AMC\
+https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8\
+#EXTINF:-1 tvg-id="AELatinAmerica.us" tvg-name="A&E HD" group-title="Premium",A&E HD\
+http://181.224.200.5:2277/play/a01e/index.m3u8\
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN HD" group-title="Premium",AXN HD\
+http://181.224.200.5:2277/play/a01h/index.m3u8\
+#EXTINF:-1 tvg-id="MiTV.do" tvg-name="MiTV" group-title="Premium",MiTV\
+https://mitv.getstreamhosting.com:1936/live/live/chunklist_w118287857.m3u8\
+#EXTINF:-1 tvg-id="Teleclasica.mx" tvg-name="TeleClasica" group-title="Premium",TeleClasica\
+https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8\
+#EXTINF:-1 tvg-id="DePeliculaClasico.mx" tvg-name="De Pelicula" group-title="Premium",De Pelicula\
+http://181.224.200.5:2277/play/a0d1/index.m3u8\
+#EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-name="Golden Edge" group-title="Premium",Golden Edge\
+http://181.224.200.5:2277/play/a0bd/index.m3u8\
+#EXTINF:-1 tvg-id="FX.mx" tvg-name="FX HD" group-title="Premium",FX HD\
+http://181.224.200.5:2277/play/a011/index.m3u8\
+#EXTINF:-1 tvg-id="Golden.mx" tvg-name="Golden HD" group-title="Premium",Golden HD\
+http://181.224.200.5:2277/play/a0do/index.m3u8\
+#EXTINF:-1 tvg-id="ParamountNetworkLatinAmerica.us" tvg-name="Paramount HD" group-title="Premium",Paramount HD\
+http://181.224.200.5:2277/play/a0df/index.m3u8\
+#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony HD" group-title="Premium",Sony HD\
+http://181.224.200.5:2277/play/a01f/index.m3u8\
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel HD" group-title="Premium",Star Channel HD\
+http://181.224.200.5:2277/play/a00z/index.m3u8\
+#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-name="Studio Universal HD" group-title="Premium",Studio Universal HD\
+http://181.224.200.5:2277/play/a01j/index.m3u8\
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-name="UNIVERSAL CHANNEL HD" group-title="Premium",UNIVERSAL CHANNEL HD\
+http://181.224.200.5:2277/play/a0ak/index.m3u8\
+#EXTINF:-1 tvg-id="WarnerChannel.mx\'94 tvg-name="Warner Channel HD" group-title="Premium",Warner Channel HD\
+http://181.224.200.5:2277/play/a01g/index.m3u8\
+#EXTINF:-1 tvg-id="ATV.pe" tvg-name="ATV" group-title="Premium",ATV\
+http://181.224.200.5:2277/play/3232/index.m3u8\
+#EXTINF:-1 tvg-id="AELatinAmerica.us" tvg-name="A&E HD" group-title="Premium",A&E HD\
+http://181.224.200.5:2277/play/a01e/index.m3u8\
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN HD" group-title="Premium",AXN HD\
+http://181.224.200.5:2277/play/a01h/index.m3u8\
+#EXTINF:-1 tvg-id="MiTV.do\'94 tvg-name="MiTV" group-title="Premium",MiTV\
+https://mitv.getstreamhosting.com:1936/live/live/chunklist_w118287857.m3u8\
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet HD" group-title="Premium",Animal Planet HD\
+http://181.224.200.5:2277/play/a00r/index.m3u8\
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America TV HD" group-title="Premium",America TV HD\
+http://181.224.200.5:2277/play/a0dc/index.m3u8\
+#EXTINF:-1 tvg-id="Teleclasica.mx" tvg-name="TeleClasica" group-title="Premium",TeleClasica\
+https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8\
+#EXTINF:-1 tvg-id="DePeliculaClasico.mx" tvg-name="De Pelicula" group-title="Premium",De Pelicula\
+http://181.224.200.5:2277/play/a0d1/index.m3u8\
+#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-name="Discovery Channel HD" group-title="Premium",Discovery Channel HD\
+http://181.224.200.5:2277/play/a00t/index.m3u8\
+#EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet HD" group-title="Premium",El Gourmet HD\
+http://181.224.200.5:2277/play/a00n/index.m3u8\
+#EXTINF:-1 tvg-id="GoldenEdge.mx\'94 tvg-name="Golden Edge" group-title="Premium",Golden Edge\
+http://181.224.200.5:2277/play/a0bd/index.m3u8\
+#EXTINF:-1 tvg-id="FX.mx" tvg-name="FX HD" group-title="Premium",FX HD\
+http://181.224.200.5:2277/play/a011/index.m3u8\
+#EXTINF:-1 tvg-id="Golden.mx" tvg-name="Golden HD" group-title="Premium",Golden HD\
+http://181.224.200.5:2277/play/a0do/index.m3u8\
+#EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2" group-title="Premium",History 2\
+http://181.224.200.5:2277/play/a01b/index.m3u8\
+#EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-name="Home & Health HD" group-title="Premium",Home & Health HD\
+http://181.224.200.5:2277/play/a00p/index.m3u8\
+#EXTINF:-1 tvg-id="History.mx" tvg-name="History Channel HD" group-title="Premium",History Channel HD\
+http://181.224.200.5:2277/play/a02b/index.m3u8\
+#EXTINF:-1 tvg-id="NationalGeographic.mx" tvg-name="Nat Geo HD" group-title="Premium",Nat Geo HD\
+http://181.224.200.5:2277/play/a012/index.m3u8\
+#EXTINF:-1 tvg-id="LasEstrellas.mx\'94 tvg-name="Las Estrellas HD" group-title="Premium",Las Estrellas HD\
+http://181.224.200.5:2277/play/a00s/index.m3u8\
+#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-name="ID HD" group-title="Premium",ID HD\
+http://181.224.200.5:2277/play/a00m/index.m3u8\
+#EXTINF:-1 tvg-id="ParamountNetworkLatinAmerica.us" tvg-name="Paramount HD" group-title="Premium",Paramount HD\
+http://181.224.200.5:2277/play/a0df/index.m3u8\
+#EXTINF:-1 tvg-id="SonyChannel.mx" tvg-name="Sony HD" group-title="Premium",Sony HD\
+http://181.224.200.5:2277/play/a01f/index.m3u8\
+#EXTINF:-1 tvg-id="StarChannel.mx" tvg-name="Star Channel HD" group-title="Premium",Star Channel HD\
+http://181.224.200.5:2277/play/a00z/index.m3u8\
+#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-name="Studio Universal HD" group-title="Premium",Studio Universal HD\
+http://181.224.200.5:2277/play/a01j/index.m3u8\
+#EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo" group-title="Premium",Telemundo\
+http://181.224.200.5:2277/play/a01q/index.m3u8\
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-name="UNIVERSAL CHANNEL HD" group-title="Premium",UNIVERSAL CHANNEL HD\
+http://181.224.200.5:2277/play/a0ak/index.m3u8\
+#EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel HD" group-title="Premium",Warner Channel HD\
+http://181.224.200.5:2277/play/a01g/index.m3u8\
+\
+\
+\
+\
+#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-name="ID HD" group-title="Documentales",ID HD\
+http://181.224.200.5:2277/play/a00m/index.m3u8\
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet HD" group-title=\'93Documentales\'94,Animal Planet HD\
+http://181.224.200.5:2277/play/a00r/index.m3u8\
+#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-name="Discovery Channel HD" group-title="Documentales",Discovery Channel HD\
+http://181.224.200.5:2277/play/a00t/index.m3u8\
+#EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2" group-title="Documentales",History 2\
+http://181.224.200.5:2277/play/a01b/index.m3u8\
+#EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-name="Home & Health HD" group-title="Documentales",Home & Health HD\
+http://181.224.200.5:2277/play/a00p/index.m3u8\
+#EXTINF:-1 tvg-id="History.mx" tvg-name="History Channel HD" group-title="Documentales",History Channel HD\
+http://181.224.200.5:2277/play/a02b/index.m3u8\
+#EXTINF:-1 tvg-id="NationalGeographic.mx" tvg-name="Nat Geo HD" group-title="Documentales",Nat Geo HD\
+http://181.224.200.5:2277/play/a012/index.m3u8\
+\
+\
+\
+\
+\
+#EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet HD" group-title=\'93Cocina\'94,El Gourmet HD\
+http://181.224.200.5:2277/play/a00n/index.m3u8\
+\
+\
+\
+\
+\
+#EXTINF:-1 tvg-id="StingrayFlashback70s.ca" tvg-name="Stingray_Flashback70s" group-title=\'93Musica\'94,Stingray_Flashback70s\
+https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/208601fc-a1b0-3a27-8918-a3734147e78e/1791348/manifest.m3u8\
+#EXTINF:-1 tvg-id="StingrayRememberthe80s.ca" tvg-name="Stingray_RememberThe80s" group-title="Musica",Stingray_RememberThe80s\
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/82f53b7b-ca5e-3494-9844-c2faca0e2ad7/1790800/manifest.m3u8\
+#EXTINF:-1 tvg-id="StingrayClassicRock.ca" tvg-name="Stingray_ClassicRock" group-title="Musica",Stingray_ClassicRock\
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/91f1e420-bb65-3ca7-97bd-d01df1ad4df1/1790800/manifest.m3u8\
+#EXTINF:-1 tvg-id="StingrayGreatestHits.ca" tvg-name="Stingray_GratestHits" group-title="Musica",Stingray_GratestHits\
+https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/b60fdee7-b18d-3d13-94e6-91a82593e061/1699825/manifest.m3u8\
+#EXTINF:-1 tvg-id="StingrayNothinBut90s.ca" tvg-name="Stingray_NothingBut90s" group-title="General",Stingray_NothingBut90s\
+https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/f5102ca4-edd7-30ac-a357-877f60db023b/1790800/manifest.m3u8\
+#EXTINF:-1 tvg-id="StingrayCountry.ca" tvg-name="Stingray_Country" group-title="General",Stingray_Country\
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/f15587f1-baba-3453-92b5-c95316b3966b/1790800/manifest.m3u8\
+#EXTINF:-1 tvg-id="StingrayHolidayscapes.ca" tvg-name="Stingray_Holidayscapes" group-title="General",Stingray_Holidayscapes\
+https://d10cyxntpn0bwm.cloudfront.net/master_1920x1080_4500kbps.m3u8\
+}
