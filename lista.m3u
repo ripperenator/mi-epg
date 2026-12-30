@@ -305,16 +305,12 @@ http://181.224.200.5:2277/play/a01e/index.m3u8\
 http://181.224.200.5:2277/play/a01h/index.m3u8\
 #EXTINF:-1 tvg-id="MiTV.do\'94 tvg-name="MiTV" group-title="Premium",MiTV\
 https://mitv.getstreamhosting.com:1936/live/live/chunklist_w118287857.m3u8\
-#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet HD" group-title="Premium",Animal Planet HD\
-http://181.224.200.5:2277/play/a00r/index.m3u8\
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America TV HD" group-title="Premium",America TV HD\
 http://181.224.200.5:2277/play/a0dc/index.m3u8\
 #EXTINF:-1 tvg-id="Teleclasica.mx" tvg-name="TeleClasica" group-title="Premium",TeleClasica\
 https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8\
 #EXTINF:-1 tvg-id="DePeliculaClasico.mx" tvg-name="De Pelicula" group-title="Premium",De Pelicula\
 http://181.224.200.5:2277/play/a0d1/index.m3u8\
-#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-name="Discovery Channel HD" group-title="Premium",Discovery Channel HD\
-http://181.224.200.5:2277/play/a00t/index.m3u8\
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet HD" group-title="Premium",El Gourmet HD\
 http://181.224.200.5:2277/play/a00n/index.m3u8\
 #EXTINF:-1 tvg-id="GoldenEdge.mx\'94 tvg-name="Golden Edge" group-title="Premium",Golden Edge\
@@ -323,18 +319,12 @@ http://181.224.200.5:2277/play/a0bd/index.m3u8\
 http://181.224.200.5:2277/play/a011/index.m3u8\
 #EXTINF:-1 tvg-id="Golden.mx" tvg-name="Golden HD" group-title="Premium",Golden HD\
 http://181.224.200.5:2277/play/a0do/index.m3u8\
-#EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2" group-title="Premium",History 2\
-http://181.224.200.5:2277/play/a01b/index.m3u8\
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-name="Home & Health HD" group-title="Premium",Home & Health HD\
 http://181.224.200.5:2277/play/a00p/index.m3u8\
-#EXTINF:-1 tvg-id="History.mx" tvg-name="History Channel HD" group-title="Premium",History Channel HD\
-http://181.224.200.5:2277/play/a02b/index.m3u8\
 #EXTINF:-1 tvg-id="NationalGeographic.mx" tvg-name="Nat Geo HD" group-title="Premium",Nat Geo HD\
 http://181.224.200.5:2277/play/a012/index.m3u8\
 #EXTINF:-1 tvg-id="LasEstrellas.mx\'94 tvg-name="Las Estrellas HD" group-title="Premium",Las Estrellas HD\
 http://181.224.200.5:2277/play/a00s/index.m3u8\
-#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-name="ID HD" group-title="Premium",ID HD\
-http://181.224.200.5:2277/play/a00m/index.m3u8\
 #EXTINF:-1 tvg-id="ParamountNetworkLatinAmerica.us" tvg-name="Paramount HD" group-title="Premium",Paramount HD\
 http://181.224.200.5:2277/play/a0df/index.m3u8\
 #EXTINF:-1 tvg-id="SonyChannel.mx" tvg-name="Sony HD" group-title="Premium",Sony HD\
@@ -372,8 +362,6 @@ http://181.224.200.5:2277/play/a012/index.m3u8\
 \
 \
 \
-#EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet HD" group-title=\'93Cocina\'94,El Gourmet HD\
-http://181.224.200.5:2277/play/a00n/index.m3u8\
 \
 \
 \
