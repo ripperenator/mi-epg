@@ -31,7 +31,7 @@ https://s.emisoras.tv:8081/dtv/tracks-v1a1/mono.ts.m3u8\
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8\
 #EXTINF:-1 tvg-id="RETV.do" tvg-name="R&ETV" group-title="Peliculas",R&ETV\
 https://cloud2.streaminglivehd.com/8072/8072/chunklist_w529786315.m3u8\
-#EXTINF:-1 tvg-id="entchannel" tvg-name=\'93ent channel" group-title="Peliculas\'94,ent channel\
+#EXTINF:-1 tvg-id="entchannel" tvg-name=\'93ent channel" group-title="Peliculas",ent channel\
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8\
 #EXTINF:-1 tvg-id="entfamily" tvg-name=\'93ent family" group-title="Peliculas",ent family\
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8\
