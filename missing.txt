@@ -1,0 +1,64 @@
+ORBITTV.do
+ImagenUniversalTV.do
+ManaclarTelevision.do
+Canal13LaRioja.ar
+MovieSphere
+PopcornCentral.mx@SD
+Microvision10.do
+Canal8CCProducciones.py
+CanalDTV.do
+RETV.do
+entchannel
+entfamily
+NextHD
+MegaCineTV.do
+MyTimeMovieNetwork.mx
+MyTimeMovieNetwork.es\'94 tvg-name=
+CascaraTV.do
+Cineaventura.us
+Cineenespanol.us
+5f1aadf373bed3000794d1d7
+MTVJerseyShore.us
+MTVReality.us
+MTVRocks.us
+PlutoTVLosnuevosdetectives.us
+ParamountNetworkdePluto.us
+PlutoTVCatastrofes.us
+PlutoTVCineRomantico.us
+ComediaMadeinSpain.us
+66b0dfa1d512590008bfa7fd
+PlutoTVImpacto.us\'94 tvg-name=
+6PlutoTVInvasionAlien.de
+5b4fc274694c027be6ed3eea
+5dcde1317578340009b751d0
+65cf6ab58145cb0008129ca8
+655f62ff954b020008c91ec6
+6479ff1c17f5e10008ad2797
+655f626d57fe4a00085c7c3e
+655f636d954b020008c93299
+65662f8a2c46f300088a84cc
+5dd837642c6e9300098ad484
+6806d570c178637410ae4962
+5de802659167b10009e7deba
+65ddec1ef7f0af0008be4b65
+5ec5761aabe4690007f6e047
+64a3f200f238ce0008d47247
+5f1ac8a87cd38d000745d7cf
+RetromusicaTelevision
+ElTreceSatelital.ar
+DodoTV
+ADN40.mx
+TVPMazatlan.mx
+TVPLosMochis.mx
+Telemax.mx
+TVPObregon.mx
+MultimediosCDMX.mx
+TVCuatro41.mx
+MiTV.do
+Teleclasica.mx
+WarnerChannel.mx\'94 tvg-name=
+MiTV.do\'94 tvg-name=
+GoldenEdge.mx\'94 tvg-name=
+LasEstrellas.mx\'94 tvg-name=
+StingrayCountry.ca
+StingrayHolidayscapes.ca
